@@ -6,11 +6,11 @@ majority_element = n/2
 
 dicionary = {}
 
-for iten in my_array:
-    if iten not in dicionary:
-        dicionary[iten] = 1
+for item in my_array:
+    if item not in dicionary:
+        dicionary[item] = 1
     else:
-        dicionary[iten] += 1
+        dicionary[item] += 1
 
 print(dicionary)
 
