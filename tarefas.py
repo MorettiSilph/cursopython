@@ -6,7 +6,7 @@ import secrets
 class Tarefa(BaseModel):
     nome: str
     descricao: str
-    concluida: bool
+    concluida: bool = False
 
 app = FastAPI()
 security = HTTPBasic()
@@ -65,7 +65,7 @@ def adicionar_tarefa(tarefa: Tarefa, credentials: HTTPBasicCredentials = Depends
     lista.append(Tarefa(
         nome = tarefa.nome,
         descricao = tarefa.descricao,
-        concluida = False
+        concluida = tarefa.concluida
     ))
 
     return {"Mensagem": "Tarefa criada com sucesso"}
